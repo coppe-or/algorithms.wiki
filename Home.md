@@ -32,3 +32,9 @@
     - [ ] XOR
     - [ ] Implication
 
+## Awesome References
+
+- [Rosetta Code]( http://rosettacode.org/wiki/Rosetta_Code )
+- [GeeksforGeeks]( http://www.geeksforgeeks.org/fundamentals-of-algorithms/ )
+- [Awesome Algorithms]( https://github.com/tayllan/awesome-algorithms )
+- [SciPy (Graph)]( https://docs.scipy.org/doc/scipy/reference/sparse.csgraph.html )
