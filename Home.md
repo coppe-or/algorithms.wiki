@@ -14,8 +14,7 @@
 
 - General
   - [ ] Simplex
-    - [ ] primal
-    - [ ] dual
+    - [X] [primal]( /coppe-or/algorithms/blob/master/general-optimization/simplex.py )
     - [ ] primal-dual
     - [ ] revised
   - [ ] Branch and Bound
